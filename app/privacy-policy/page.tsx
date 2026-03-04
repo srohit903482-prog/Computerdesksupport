@@ -8,7 +8,7 @@ export default function PrivacyPolicyPage() {
                         <h1 className="text-4xl md:text-5xl font-bold text-professional-navy mb-6">Privacy Policy</h1>
                         <p className="text-xl text-medium-gray mb-8 leading-relaxed">
                             Your privacy is important to us. This policy explains how we collect, use, and protect your information
-                            when you use our printer technical support services.
+                            when you use our computer technical support services.
                         </p>
                         <p className="text-medium-gray">
                             Last updated: December 2023
@@ -26,13 +26,13 @@ export default function PrivacyPolicyPage() {
 
                             <h3 className="text-xl font-semibold text-professional-navy mb-4">Personal Information</h3>
                             <p className="text-medium-gray mb-6">
-                                When you contact us for printer support, we may collect the following information:
+                                When you contact us for computer support, we may collect the following information:
                             </p>
                             <ul className="list-disc pl-6 text-medium-gray mb-8 space-y-2">
                                 <li>Name and contact information (phone number, email address)</li>
                                 <li>Service address (for onsite technician visits)</li>
-                                <li>Printer make, model, and serial number</li>
-                                <li>Description of printer issues and symptoms</li>
+                                <li>Computer make, model, and serial number</li>
+                                <li>Description of computer issues and symptoms</li>
                                 <li>Payment information (for paid services)</li>
                             </ul>
 
@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
                             </p>
                             <ul className="list-disc pl-6 text-medium-gray mb-8 space-y-2">
                                 <li>Computer system information</li>
-                                <li>Printer driver and software configurations</li>
+                                <li>Hardware drivers and software configurations</li>
                                 <li>Network settings and connectivity information</li>
                                 <li>Error logs and diagnostic data</li>
                             </ul>
@@ -50,7 +50,7 @@ export default function PrivacyPolicyPage() {
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">2. How We Use Your Information</h2>
                             <p className="text-medium-gray mb-6">We use your information to:</p>
                             <ul className="list-disc pl-6 text-medium-gray mb-8 space-y-2">
-                                <li>Provide technical support and resolve printer issues</li>
+                                <li>Provide technical support and resolve computer issues</li>
                                 <li>Schedule onsite technician appointments</li>
                                 <li>Process payments and manage billing</li>
                                 <li>Improve our services and support processes</li>
@@ -67,7 +67,7 @@ export default function PrivacyPolicyPage() {
                                 <li>With your explicit consent</li>
                                 <li>To trusted service providers who assist in operating our business</li>
                                 <li>When required by law or to protect our legal rights</li>
-                                <li>To printer manufacturers for warranty service claims</li>
+                                <li>To computer manufacturers for warranty service claims</li>
                             </ul>
 
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">4. Data Security</h2>
@@ -87,7 +87,7 @@ export default function PrivacyPolicyPage() {
                                 During remote support sessions:
                             </p>
                             <ul className="list-disc pl-6 text-medium-gray mb-8 space-y-2">
-                                <li>We only access files and systems necessary to resolve your printer issue</li>
+                                <li>We only access files and systems necessary to resolve your computer issue</li>
                                 <li>All remote sessions are logged for quality assurance</li>
                                 <li>You can end the remote session at any time</li>
                                 <li>Remote access is disconnected immediately after service completion</li>
@@ -141,7 +141,7 @@ export default function PrivacyPolicyPage() {
                             <div className="bg-soft-blue rounded-xl p-6 card-shadow mb-8">
                                 <ul className="space-y-2 text-medium-gray">
                                     <li><strong>Phone:</strong> 903-482-1319</li>
-                                    <li><strong>Email:</strong> privacy@printertechnical.com</li>
+                                    <li><strong>Email:</strong> privacy@computertechnical.com</li>
                                     <li><strong>Address:</strong> [Your Business Address]</li>
                                 </ul>
                             </div>
@@ -153,9 +153,9 @@ export default function PrivacyPolicyPage() {
             {/* CTA Section */}
             <section className="section-padding bg-professional-navy text-white">
                 <div className="container mx-auto px-6 text-center">
-                    <h2 className="text-3xl font-bold mb-6">Need Printer Support?</h2>
+                    <h2 className="text-3xl font-bold mb-6">Need Computer Support?</h2>
                     <p className="text-xl mb-8 max-w-2xl mx-auto">
-                        Our certified technicians are ready to help you with secure, professional printer support services.
+                        Our certified technicians are ready to help you with secure, professional computer support services.
                     </p>
 
                     <a href="tel:9034821319" className="bg-accent-teal hover:bg-white hover:text-accent-teal px-8 py-4 rounded-xl font-semibold hover-lift inline-block floating-action">

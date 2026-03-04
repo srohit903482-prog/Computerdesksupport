@@ -15,43 +15,43 @@ export default function CustomerTestimonials() {
       name: "Sarah Johnson",
       rating: 5,
       review:
-        "Amazing service! My HP printer was down during an important work deadline. The technician fixed it remotely in just 15 minutes. Lifesavers!",
-      verified: "Verified Purchase • HP OfficeJet Pro"
+        "Amazing service! My HP laptop was running extremely slow and kept freezing. The technician fixed it remotely in just 20 minutes. Lifesavers!",
+      verified: "Verified Purchase • HP Pavilion Laptop"
     },
     {
       name: "Mike Chen",
       rating: 5,
       review:
-        "Called for a Brother printer issue. The technician was knowledgeable and patient. Walked me through the entire process. Highly recommend!",
-      verified: "Verified Purchase • Brother MFC-L2750DW"
+        "Called for a Dell computer blue screen issue. The technician was knowledgeable and patient. Walked me through the entire process. Highly recommend!",
+      verified: "Verified Purchase • Dell Inspiron Desktop"
     },
     {
       name: "Emily Davis",
       rating: 4.5,
       review:
-        "Onsite service was fantastic! The technician arrived on time, diagnosed the issue quickly, and had my Canon printer working perfectly.",
-      verified: "Verified Purchase • Canon PIXMA"
+        "Onsite service was fantastic! The technician arrived on time, diagnosed my Lenovo ThinkPad issue quickly, and had it working perfectly.",
+      verified: "Verified Purchase • Lenovo ThinkPad"
     },
     {
       name: "Robert Martinez",
       rating: 5,
       review:
-        "The live chat support was incredibly helpful. Got my Epson printer working again in minutes.",
-      verified: "Verified Purchase • Epson EcoTank"
+        "The live chat support was incredibly helpful. Got my HP computer's Wi-Fi connection working again in minutes.",
+      verified: "Verified Purchase • HP Envy Desktop"
     },
     {
       name: "Lisa Thompson",
       rating: 4.5,
       review:
-        "Great service overall. The driver download section saved me hours of searching.",
-      verified: "Verified Purchase • Xerox WorkCentre"
+        "Great service overall. They helped me upgrade my Dell laptop's RAM and it's running like new.",
+      verified: "Verified Purchase • Dell XPS Laptop"
     },
     {
       name: "David Wilson",
       rating: 5,
       review:
-        "Called at 2 AM with a printer emergency. They answered immediately and helped me fix the issue.",
-      verified: "Verified Purchase • Samsung Laser"
+        "Called at 2 AM with a Lenovo computer emergency. They answered immediately and helped me fix the startup issue.",
+      verified: "Verified Purchase • Lenovo IdeaPad"
     }
   ];
 

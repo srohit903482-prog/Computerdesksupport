@@ -6,7 +6,7 @@ export interface BrandData {
     logo: string;
     color:string;
     border:string;
-    printerImage: string;
+    computerImage: string;
     description: string;
     heroGradient: string;
     series: string[];
@@ -21,56 +21,100 @@ export const brandsData: Record<string, BrandData> = {
         logo: "/images/hp-logo.png",
         color:"#0096d6",
         border:"#0096d6",
-        printerImage: "/images/hp-printer.png",
-        description: "Specialized technical assistance for all HP printer models. We resolve connection issues, driver problems, and hardware glitches.",
+        computerImage: "/images/hp-logo.png",
+        description: "Specialized technical assistance for all HP laptop and desktop models. We resolve system errors, driver issues, hardware failures, and performance problems.",
         heroGradient: "from-blue-50 to-white",
-        series: ["LaserJet Series", "OfficeJet Series", "DeskJet Series", "Envy Series"],
+        series: ["HP Pavilion Series", "HP Envy Series", "HP Spectre Series", "HP ProBook Series", "HP EliteBook Series", "HP Omen Series"],
         commonIssues: [
-            { title: "Printer Offline", description: "Fix 'Printer is offline' status issues and connectivity problems.", icon: "fa-wifi" },
-            { title: "Paper Jam", description: "Safe removal of paper jams and prevention of future occurrences.", icon: "fa-scroll" },
-            { title: "Print Spooler", description: "Troubleshoot stuck print jobs and spooler service errors.", icon: "fa-print" },
-            { title: "Print Quality", description: "Fix streaks, fading, and color misalignment on your prints.", icon: "fa-fill-drip" },
+            { 
+                title: "🌐 Connectivity Problems", 
+                description: "Wi-Fi connection errors, frequent network drops, Bluetooth issues, and 'No Internet' problems.\n• Wireless network configuration\n• Ethernet and LAN setup\n• Bluetooth device pairing issues\n• HP Support Assistant network diagnostics", 
+                icon: "fa-wifi" 
+            },
+            { 
+                title: "🐢 Performance & Display Issues", 
+                description: "Slow performance, freezing, overheating, screen flickering, or display not turning on.\n• Startup optimization and system cleanup\n• Overheating and fan troubleshooting\n• Graphics driver updates\n• Display and resolution configuration", 
+                icon: "fa-tachometer-alt" 
+            },
+            { 
+                title: "⚠ Error Messages & Startup Problems", 
+                description: "Blue Screen (BSOD), boot failures, automatic repair loops, and system crashes.\n• Error code diagnosis and resolution\n• BIOS reset and firmware updates\n• Windows recovery and system restore\n• Hardware diagnostics testing", 
+                icon: "fa-exclamation-triangle" 
+            },
+            { 
+                title: "🧩 Driver & Software Issues", 
+                description: "Driver installation failures, software conflicts, and compatibility problems.\n• HP driver installation and updates\n• HP Support Assistant troubleshooting\n• Microsoft Office & email setup issues\n• Operating system compatibility fixes", 
+                icon: "fa-cog" 
+            },
         ]
     },
     
-    brother: {
-        name: "Brother",
-        fullName: "Brother",
-        slug: "brother",
-        logo: "/images/brother-logo.png",
-        color:"#0d2ea0",
-        border:"#5B9BD5",
-
-
-        printerImage: "/images/brother-printer.png",
-        description: "Expert technical assistance for all Brother printer models. Fast solutions for home and office equipment.",
+    dell: {
+        name: "Dell",
+        fullName: "Dell",
+        slug: "dell",
+        logo: "/images/dell-logo.png",
+        color:"#007DB8",
+        border:"#007DB8",
+        computerImage: "/images/dell-logo.png",
+        description: "Expert technical assistance for all Dell laptop and desktop models. Fast, reliable solutions for home users, businesses, and gaming systems.",
         heroGradient: "from-blue-50 to-white",
-        series: ["MFC Series", "HL Series", "DCP Series", "InkBenefit Series"],
+        series: ["Inspiron Series", "XPS Series", "Vostro Series", "Latitude Series", "OptiPlex Series", "Alienware Series"],
         commonIssues: [
-            { title: "Deep Sleep Mode", description: "Fix printer unable to wake up from deep sleep mode.", icon: "fa-bed" },
-            { title: "Drum Replacement", description: "Assistance with drum unit replacement and counter reset.", icon: "fa-circle-notch" },
-            { title: "Network Setup", description: "Wireless and wired network configuration for your Brother printer.", icon: "fa-network-wired" },
-            { title: "Print Quality", description: "Resolve blurry text, fading, or toner lines on documents.", icon: "fa-file-alt" },
+            { 
+                title: "🌐 Connectivity Problems", 
+                description: "Wi-Fi setup issues, network drops, Ethernet connection failures, and 'No Internet' errors.\n• Wireless network configuration\n• Ethernet and LAN connectivity setup\n• Bluetooth device connection troubleshooting\n• Network driver installation and updates", 
+                icon: "fa-wifi" 
+            },
+            { 
+                title: "🐢 Performance & Hardware Issues", 
+                description: "Slow performance, system freezing, overheating, unusual noises, or hardware failures.\n• Startup optimization and system cleanup\n• RAM and SSD upgrade support\n• Overheating and fan issue resolution\n• Hard drive and motherboard diagnostics", 
+                icon: "fa-microchip" 
+            },
+            { 
+                title: "⚠ Error Messages & Startup Problems", 
+                description: "Dell error codes, Blue Screen (BSOD), boot failures, and system crash issues.\n• Error code diagnosis and resolution\n• BIOS reset and firmware updates\n• Windows recovery and startup repair\n• Hardware diagnostic testing", 
+                icon: "fa-exclamation-circle" 
+            },
+            { 
+                title: "🧩 Driver & Software Issues", 
+                description: "Driver installation failures, software conflicts, and compatibility problems.\n• Dell driver installation and updates\n• Dell SupportAssist troubleshooting\n• Microsoft Office & email setup issues\n• Operating system compatibility fixes", 
+                icon: "fa-download" 
+            },
         ]
     },
-    canon: {
-        name: "Canon",
-        fullName: "Canon",
-        slug: "canon",
-        color:"#e41920",
-        border:"#5B9BD5",
-
-
-        logo: "/images/canon-logo.png",
-        printerImage: "/images/canon-printer.png",
-        description: "Professional technical assistance for all Canon printer models. Quality support for PIXMA, MAXIFY and imageCLASS series.",
+    lenovo: {
+        name: "Lenovo",
+        fullName: "Lenovo",
+        slug: "lenovo",
+        color:"#E2231A",
+        border:"#E2231A",
+        logo: "/images/lenovo-logo.png",
+        computerImage: "/images/lenovo-logo.png",
+        description: "Professional technical assistance for all Lenovo laptop and desktop models. Reliable support for ThinkPad, IdeaPad, Legion, Yoga, and ThinkCentre series.",
         heroGradient: "from-red-50 to-white",
-        series: ["PIXMA Series", "MAXIFY Series", "imageCLASS", "imagePROGRAF"],
+        series: ["ThinkPad Series", "IdeaPad Series", "Legion Series", "Yoga Series", "ThinkCentre Series", "ThinkStation Series"],
         commonIssues: [
-            { title: "Error E02/E03", description: "Resolution for common Canon error codes and paper feed issues.", icon: "fa-exclamation-triangle" },
-            { title: "Wifi Connection", description: "Setup and troubleshooting of Canon wireless printing.", icon: "fa-wifi" },
-            { title: "Print Head", description: "Cleaning and maintenance guidance for Canon print heads.", icon: "fa-spray-can" },
-            { title: "Ink Recognition", description: "Fix issues with cartridge recognition and ink level monitoring.", icon: "fa-tint" },
+            { 
+                title: "🌐 Connectivity Problems", 
+                description: "Wi-Fi setup issues, frequent network drops, Ethernet failures, and Bluetooth connection errors.\n• Wireless network configuration\n• LAN and Ethernet connectivity setup\n• Bluetooth device troubleshooting\n• Network driver updates and resets", 
+                icon: "fa-network-wired" 
+            },
+            { 
+                title: "🐢 Performance & System Issues", 
+                description: "Slow performance, freezing, overheating, battery drain, or unexpected shutdowns.\n• Startup optimization and system cleanup\n• Lenovo Vantage troubleshooting\n• Battery health diagnostics\n• Cooling fan and overheating fixes", 
+                icon: "fa-battery-half" 
+            },
+            { 
+                title: "⚠ Error Messages & Startup Problems", 
+                description: "Boot failures, blue screen (BSOD), automatic repair loops, and system crashes.\n• Error code diagnosis and resolution\n• BIOS reset and firmware updates\n• Windows recovery and system restore\n• Hardware diagnostics testing", 
+                icon: "fa-bug" 
+            },
+            { 
+                title: "🧩 Driver & Software Issues", 
+                description: "Driver installation failures, software conflicts, and compatibility problems.\n• Lenovo driver installation and updates\n• Lenovo Vantage setup and troubleshooting\n• Microsoft Office & email configuration\n• Operating system compatibility fixes", 
+                icon: "fa-tools" 
+            },
         ]
     }
 };

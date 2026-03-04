@@ -33,7 +33,7 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                 />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-professional-navy mb-6">
-                {brand.fullName} Printer Support
+                {brand.fullName} Computer Support
               </h1>
               <p className="text-lg text-medium-gray mb-8 leading-relaxed">{brand.description}</p>
 
@@ -42,13 +42,13 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                 <div className="flex items-center gap-3 bg-white p-4 rounded-lg shadow-sm">
                   <i className="fas fa-check-circle text-2xl" style={{ color: brand.color }}></i>
                   <span className="font-semibold text-gray-800 whitespace-nowrap">
-                    Certified {brand.name} Technicians
+                    Certified {brand.name} Computer Technicians
                   </span>
                 </div>
                 <div className="flex items-center gap-3 bg-white p-4 rounded-lg shadow-sm">
                   <i className="fas fa-clock text-2xl" style={{ color: brand.color }}></i>
                   <span className="font-semibold text-gray-800 whitespace-nowrap">
-                    24/7 Support Available
+                    24/7 Technical Support Available
                   </span>
                 </div>
                 <div className="flex items-center gap-3 bg-white p-4 rounded-lg shadow-sm">
@@ -61,6 +61,18 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                   <i className="fas fa-shield-alt text-2xl" style={{ color: brand.color }}></i>
                   <span className="font-semibold text-gray-800 whitespace-nowrap">
                     Warranty-Compatible Repairs
+                  </span>
+                </div>
+                <div className="flex items-center gap-3 bg-white p-4 rounded-lg shadow-sm">
+                  <i className="fas fa-wrench text-2xl" style={{ color: brand.color }}></i>
+                  <span className="font-semibold text-gray-800 whitespace-nowrap">
+                    Hardware & Software Troubleshooting
+                  </span>
+                </div>
+                <div className="flex items-center gap-3 bg-white p-4 rounded-lg shadow-sm">
+                  <i className="fas fa-network-wired text-2xl" style={{ color: brand.color }}></i>
+                  <span className="font-semibold text-gray-800 whitespace-nowrap">
+                    Network & System Configuration Support
                   </span>
                 </div>
               </div>
@@ -107,24 +119,38 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
       <section className="py-16 bg-white">
         <div className="container mx-auto px-6">
           <h2 className="text-3xl font-bold text-center text-professional-navy mb-12">
-            {/* Supported  {brand.name} Series */}
-            {/* Get Expert Solutions for {brand.name} Printers */}
-            {brand.name} Printer Series We Support
+            {brand.name} Computer Series We Support
           </h2>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {brand.series.map((item, index) => (
-              <div
-                key={index}
-                className="bg-white p-6 rounded-xl shadow-md text-center hover:shadow-md transition-shadow border border-light-gray"
-              >
-                <div className="flex justify-center mb-4">
-                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="64" height="64" fill={brand.color} style={{opacity:1}}>
-                    <path d="M24.57 12.125h-2.12c-.208-1.34-1.248-2.76-2.445-3.967c-1.277-1.24-2.654-2.234-3.784-2.37a2 2 0 0 0-.197-.015h-7.43a.45.45 0 0 0-.45.452v5.9H6.07a2 2 0 0 0-2 2V23h4.073v2.08a.45.45 0 0 0 .452.447h13.444c.117 0 .23-.045.317-.13s.138-.2.138-.318V23h4.074v-8.875a2 2 0 0 0-2-2zm-2.98 12.5H9.042V21.5H21.59v3.126zm0-10.704q.001-.045-.004-.095a.45.45 0 0 0-.124-.2H9.042v-6.95h6.988c.305-.018.567.283.77.972c.182.655.228 1.51.228 2.102c0 .432-.02.724-.02.724l-.036.478l.48.005c.002 0 1.11.014 2.196.26c1.044.226 1.86.675 1.938 1.184q.004.07.003.134v1.387z"/>
-                  </svg>
+          <p className="text-center text-lg text-medium-gray mb-8 max-w-3xl mx-auto">
+            We provide expert technical support for the following Lenovo computer series:
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {brand.series.map((item, index) => {
+              const descriptions = [
+                "Business-class laptops known for durability and security",
+                "Everyday home and student laptops", 
+                "High-performance gaming laptops and desktops",
+                "Premium 2-in-1 convertible laptops",
+                "Business desktop solutions",
+                "Professional-grade workstations"
+              ];
+              return (
+                <div
+                  key={index}
+                  className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow border border-light-gray"
+                >
+                  <div className="flex items-start gap-4">
+                    <div className="w-12 h-12 flex-shrink-0 rounded-full flex items-center justify-center" style={{ backgroundColor: `${brand.color}20` }}>
+                      <i className="fas fa-laptop text-xl" style={{ color: brand.color }}></i>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-gray-800 mb-2">{item}</h3>
+                      <p className="text-sm text-gray-600">{descriptions[index]}</p>
+                    </div>
+                  </div>
                 </div>
-                <h3 className="font-semibold text-gray-800">{item}</h3>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>
@@ -134,112 +160,72 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-professional-navy mb-4">Our Services</h2>
-            <p className="text-lg text-medium-gray max-w-3xl mx-auto">We provide comprehensive printer support to ensure your business operations run smoothly without technical interruptions.</p>
+            <p className="text-lg text-medium-gray max-w-3xl mx-auto">We provide comprehensive Lenovo computer support services to ensure your home and business operations run smoothly without technical interruptions. Our certified technicians deliver reliable solutions for hardware repairs, software troubleshooting, system optimization, and network configuration.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-download text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-download text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Driver Installation</h3>
-              <p className="text-gray-600 text-sm">Seamless installation of the latest printer drivers for all operating systems to ensure compatibility and performance.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">💻 Driver Installation</h3>
+              <p className="text-gray-600 text-sm">Seamless installation and updating of the latest computer drivers to ensure full compatibility, stability, and peak performance.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-sliders text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-cog text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Configuration Support</h3>
-              <p className="text-gray-600 text-sm">Tailored configuration of printer settings to match your specific business needs and workflow requirements.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">⚙ Configuration Support</h3>
+              <p className="text-gray-600 text-sm">Customized system configuration tailored to your home or business requirements, including user accounts, security settings, and performance optimization.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-wrench text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-wrench text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Hardware Repairs</h3>
-              <p className="text-gray-600 text-sm">Expert diagnosis and repair of mechanical issues, from paper jams to replacing worn-out components.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">🛠 Hardware Repairs</h3>
+              <p className="text-gray-600 text-sm">Expert diagnosis and repair of hardware issues, including motherboard faults, RAM problems, hard drive failures, overheating, and component replacement.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-network-wired text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-network-wired text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Network Setup</h3>
-              <p className="text-gray-600 text-sm">Configuration of wired and wireless network connections, enabling secure sharing across your office.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">🌐 Network Setup</h3>
+              <p className="text-gray-600 text-sm">Configuration of wired and wireless network connections, enabling secure internet access and device sharing across your home or office.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-rotate text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-sync-alt text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Software Updates</h3>
-              <p className="text-gray-600 text-sm">Regular firmware and software updates to patch security vulnerabilities and improve device functionality.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">🔄 Software Updates</h3>
+              <p className="text-gray-600 text-sm">Regular operating system and software updates to enhance security, fix bugs, and improve overall system functionality.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-bug-slash text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-exclamation-triangle text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Error Resolution</h3>
-              <p className="text-gray-600 text-sm">Fast troubleshooting and resolution of error codes, connectivity drops, and printing anomalies.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">⚠ Error Resolution</h3>
+              <p className="text-gray-600 text-sm">Fast troubleshooting and resolution of system errors, startup failures, blue screen issues (BSOD), and software conflicts.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-screwdriver-wrench text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-broom text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Maintenance</h3>
-              <p className="text-gray-600 text-sm">Routine preventive maintenance checks to clean and optimize your printers, extending their lifespan.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">🧹 System Maintenance</h3>
+              <p className="text-gray-600 text-sm">Routine preventive maintenance including disk cleanup, virus scanning, system optimization, and performance tuning to extend your computer's lifespan.</p>
             </div>
 
             <div className="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-              <div className="relative w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
-                <svg className="absolute inset-0 w-full h-full opacity-20" fill="#000000" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M210.6665,76H196V40a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4V76H45.3335C33.57031,76,24,84.97168,24,96v80a4.0002,4.0002,0,0,0,4,4H60v40a4.0002,4.0002,0,0,0,4,4H192a4.0002,4.0002,0,0,0,4-4V180h32a4.0002,4.0002,0,0,0,4-4V96C232,84.97168,222.42969,76,210.6665,76ZM68,44H188V76H68ZM188,216H68V156H188Zm36-44H196V152a4.0002,4.0002,0,0,0-4-4H64a4.0002,4.0002,0,0,0-4,4v20H32V96c0-6.61719,5.98145-12,13.3335-12h165.333C218.01855,84,224,89.38281,224,96Zm-27.99414-56a8,8,0,1,1-8-8A8.00917,8.00917,0,0,1,196.00586,116Z"/>
-                </svg>
-                <div className="absolute top-1 right-1 w-6 h-6 rounded flex items-center justify-center z-10" style={{ backgroundColor: brand.color }}>
-                  <i className="fa-solid fa-shield-halved text-white text-xs"></i>
-                </div>
+              <div className="w-16 h-16 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
+                <i className="fas fa-shield-alt text-3xl" style={{ color: brand.color }}></i>
               </div>
-              <h3 className="text-lg font-semibold text-gray-800 mb-3">Security Setup</h3>
-              <p className="text-gray-600 text-sm">Implementation of user authentication, encryption, and access controls to protect sensitive data.</p>
+              <h3 className="text-lg font-semibold text-gray-800 mb-3">🔐 Security Setup</h3>
+              <p className="text-gray-600 text-sm">Implementation of antivirus protection, firewall configuration, data encryption, and user access controls to safeguard sensitive information.</p>
             </div>
           </div>
         </div>
@@ -335,7 +321,7 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
 
         <div className="container mx-auto px-6 mt-16">
           <h2 className="text-3xl font-bold text-center text-black mb-12">
-            Common {brand.name} Printer Issues We Fix
+            Common {brand.name} Computer Issues We Fix
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="bg-white p-6 rounded-xl shadow-sm">
@@ -346,7 +332,7 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                 <div className="flex-1">
                   <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-2">Connectivity Problems</h3>
                   <p className="text-gray-600 text-sm mb-3">
-                    Wi-Fi setup issues, network drops, USB connection failures, and printer not found errors.
+                    Wi-Fi setup issues, frequent network drops, Ethernet failures, and Bluetooth connection errors.
                   </p>
                   <ul className="space-y-2">
                     <li className="flex items-start gap-2 text-sm text-gray-700">
@@ -355,11 +341,15 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>USB and Ethernet connectivity</span>
+                      <span>LAN and Ethernet connectivity setup</span>
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>Mobile printing setup ({brand.name} Smart app)</span>
+                      <span>Bluetooth device troubleshooting</span>
+                    </li>
+                    <li className="flex items-start gap-2 text-sm text-gray-700">
+                      <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
+                      <span>Network driver updates and resets</span>
                     </li>
                   </ul>
                 </div>
@@ -368,25 +358,29 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
             <div className="bg-white p-6 rounded-xl shadow-sm">
               <div className="flex items-start gap-4">
                 <div className="w-12 h-12 flex-shrink-0 rounded-full flex items-center justify-center" style={{ backgroundColor: brand.color }}>
-                  <i className="fas fa-tint text-white text-lg"></i>
+                  <i className="fas fa-battery-half text-white text-lg"></i>
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-2">Print Quality Issues</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-2">Performance & System Issues</h3>
                   <p className="text-gray-600 text-sm mb-3">
-                    Faded prints, streaks, smudges, wrong colors, and printhead alignment problems.
+                    Slow performance, freezing, overheating, battery drain, or unexpected shutdowns.
                   </p>
                   <ul className="space-y-2">
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>Printhead cleaning and alignment</span>
+                      <span>Startup optimization and system cleanup</span>
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>Color calibration and settings</span>
+                      <span>Lenovo Vantage troubleshooting</span>
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>Ink cartridge troubleshooting</span>
+                      <span>Battery health diagnostics</span>
+                    </li>
+                    <li className="flex items-start gap-2 text-sm text-gray-700">
+                      <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
+                      <span>Cooling fan and overheating fixes</span>
                     </li>
                   </ul>
                 </div>
@@ -400,7 +394,7 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                 <div className="flex-1">
                   <h3 className="text-lg md:text-xl font-bold text-gray-800 mb-2">Error Messages</h3>
                   <p className="text-gray-600 text-sm mb-3">
-                    {brand.name} error codes, paper jams, ink system failures, and device status problems.
+                    Boot failures, blue screen (BSOD), automatic repair loops, and system crashes.
                   </p>
                   <ul className="space-y-2">
                     <li className="flex items-start gap-2 text-sm text-gray-700">
@@ -409,11 +403,15 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>Paper jam removal and prevention</span>
+                      <span>BIOS reset and firmware updates</span>
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>Firmware updates and reset procedures</span>
+                      <span>Windows recovery and system restore</span>
+                    </li>
+                    <li className="flex items-start gap-2 text-sm text-gray-700">
+                      <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
+                      <span>Hardware diagnostics testing</span>
                     </li>
                   </ul>
                 </div>
@@ -432,15 +430,19 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                   <ul className="space-y-2">
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>{brand.name} driver installation and updates</span>
+                      <span>Lenovo driver installation and updates</span>
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>{brand.name} Smart app setup and troubleshooting</span>
+                      <span>Lenovo Vantage setup and troubleshooting</span>
                     </li>
                     <li className="flex items-start gap-2 text-sm text-gray-700">
                       <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
-                      <span>Operating system compatibility</span>
+                      <span>Microsoft Office & email configuration</span>
+                    </li>
+                    <li className="flex items-start gap-2 text-sm text-gray-700">
+                      <i className="fas fa-check mt-0.5 flex-shrink-0" style={{ color: brand.color }}></i>
+                      <span>Operating system compatibility fixes</span>
                     </li>
                   </ul>
                 </div>
@@ -470,7 +472,7 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                 <i className="fas fa-search text-2xl" style={{ color: brand.color }}></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">2. Diagnosis</h3>
-              <p className="text-gray-600">Our technicians identify the root cause of your {brand.name} printer issue.</p>
+              <p className="text-gray-600">Our technicians identify the root cause of your {brand.name} computer issue.</p>
             </div>
             <div className="text-center">
               <div className="w-12 h-12 rounded-full mx-auto mb-6 flex items-center justify-center" style={{ backgroundColor: `${brand.color}20` }}>
@@ -484,7 +486,7 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
                 <i className="fas fa-check text-2xl" style={{ color: brand.color }}></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">4. Verification</h3>
-              <p className="text-gray-600">We ensure your {brand.name} printer is working perfectly before completion.</p>
+              <p className="text-gray-600">We ensure your {brand.name} computer is working perfectly before completion.</p>
             </div>
           </div>
         </div>
@@ -494,10 +496,10 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
       <section className="py-20 bg-professional-navy text-white text-center">
         <div className="container mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
-            Need Immediate Help with your {brand.name} Printer?
+            Need Immediate Help with your {brand.name} Computer?
           </h2>
           <p className="text-xl text-blue-100 mb-10 max-w-2xl mx-auto">
-            Our certified technicians are ready to diagnose and fix your printer issues remotely or onsite.
+            Our certified technicians are ready to diagnose and fix your computer issues remotely or onsite.
           </p>
           <a
             style={{

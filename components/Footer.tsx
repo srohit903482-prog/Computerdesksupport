@@ -15,9 +15,9 @@ export default function Footer() {
                             <div className="p-2 rounded-lg">
                                 <img src="/images/web-logo.png" alt="Printer Desk Support" className="w-24 h-24" />
                             </div>
-                            <Link href="/" className="text-xl font-semibold font-serif hover:text-[#0096D6] transition-colors">PrintDesk Support</Link>
+                            <Link href="/" className="text-xl font-semibold font-serif hover:text-[#0096D6] transition-colors">ComputerDesk Support</Link>
                         </div>
-                        <p className="text-gray-300 mb-4">Professional technical support for all printer brands with certified technicians.</p>
+                        <p className="text-gray-300 mb-4">Professional technical support for all computer brands with certified technicians.</p>
                         <div className="flex gap-3 justify-center md:justify-start">
                             <a href="#" className="bg-gray-500 hover:bg-blue-600 text-white w-8 h-8 rounded flex items-center justify-center transition-colors">
                                 <i className="fab fa-facebook-f text-sm"></i>
@@ -41,8 +41,8 @@ export default function Footer() {
                         <h4 className="text-lg font-semibold mb-6">Brand Support</h4>
                         <ul className="space-y-3">
                             <li><Link href="/support/hp" className="text-gray-300 hover:text-[#0096D6]">HP Support</Link></li>
-                            <li><Link href="/support/brother" className="text-gray-300 hover:text-[#0096D6]">Brother Support</Link></li>
-                            <li><Link href="/support/canon" className="text-gray-300 hover:text-[#0096D6]">Canon Support</Link></li>
+                            <li><Link href="/support/dell" className="text-gray-300 hover:text-[#0096D6]">Dell Support</Link></li>
+                            <li><Link href="/support/lenovo" className="text-gray-300 hover:text-[#0096D6]">Lenovo Support</Link></li>
                             <li><Link href="/pricing" className="text-gray-300 hover:text-[#0096D6]">Support Plans</Link></li>
                         </ul>
                     </div>
@@ -53,7 +53,7 @@ export default function Footer() {
                             <li><Link href="/troubleshooting" className="text-gray-300 hover:text-[#0096D6]">Troubleshooting</Link></li>
                             <li><Link href="/onsite" className="text-gray-300 hover:text-[#0096D6]">Onsite Service</Link></li>
                             <li><Link href="/driver-downloads" className="text-gray-300 hover:text-[#0096D6]">Driver Downloads</Link></li>
-                            <li><Link href="/repair" className="text-gray-300 hover:text-[#0096D6]">Printer Repair</Link></li>
+                            <li><Link href="/repair" className="text-gray-300 hover:text-[#0096D6]">Computer Repair</Link></li>
                         </ul>
                     </div>
 
@@ -69,7 +69,7 @@ export default function Footer() {
                 </div>
 
                 <div className="pt-8 border-t border-gray-700 text-center text-gray-400">
-                    <p>&copy; 2023 Printer Technical Support. All rights reserved.</p>
+                    <p>&copy; 2023 Computer Technical Support. All rights reserved.</p>
                 </div>
             </div>
 

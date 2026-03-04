@@ -23,13 +23,13 @@ export default function Home() {
         <div className="relative container mx-auto px-6 py-20 md:py-16 text-center">
           <div className="max-w-4xl mx-auto">
             <h1 className="text-4xl md:text-6xl font-bold text-professional-navy mb-6 leading-tight">
-              Professional Printer
+              Professional Computer
               <br />
               <span className="text-[#0096D6]">Technical Support</span>
             </h1>
             <p className="text-lg md:text-xl text-medium-gray max-w-2xl mx-auto mb-12 leading-relaxed">
-              Expert troubleshooting and technical solutions for HP, Brother, Canon, and all major printer
-              brands. Certified technicians ready to resolve your printer issues quickly and professionally.
+              Expert troubleshooting and technical solutions for HP, Dell, Lenovo, and all major computer
+              brands. Certified technicians ready to resolve your computer issues quickly and professionally.
             </p>
 
             {/* Professional Service Cards */}
@@ -46,7 +46,7 @@ export default function Home() {
                   />
                 </div>
                 <h3 className="font-bold text-lg mb-2">HP Support</h3>
-                <p className="text-sm text-gray-600 mb-4">LaserJet, OfficeJet, DeskJet, Envy</p>
+                <p className="text-sm text-gray-600 mb-4">Pavilion, Envy, Spectre, ProBook, EliteBook, Omen</p>
                 <Link
                   href="/support/hp"
                   className="block w-full bg-medium-blue hover:bg-[#0096D6] text-white text-center py-3  rounded-lg font-semibold smooth-transition"
@@ -55,42 +55,30 @@ export default function Home() {
                 </Link>
               </div>
 
-              {/* Brother Card */}
+              {/* Dell Card */}
               <div className="bg-white p-6 rounded-xl shadow-md card-shadow hover-lift text-center border-t-4 border-blue-800">
                 <div className="h-16 flex items-center justify-center mb-4">
-                  <Image
-                    src="/images/brother-logo.png"
-                    alt="Brother"
-                    width={150}
-                    height={150}
-                    className="max-h-12 w-auto object-contain"
-                  />
+                  <span className="text-3xl font-bold text-blue-800">DELL</span>
                 </div>
-                <h3 className="font-bold text-lg mb-2">Brother Support</h3>
-                <p className="text-sm text-gray-600 mb-4">MFC, HL, DCP, InkBenefit</p>
+                <h3 className="font-bold text-lg mb-2">Dell Support</h3>
+                <p className="text-sm text-gray-600 mb-4">Inspiron, XPS, Vostro, Latitude, OptiPlex, Alienware</p>
                 <Link
-                  href="/support/brother"
+                  href="/support/dell"
                   className="block w-full bg-medium-blue hover:bg-[#0D2EA0] text-white text-center py-3 rounded-lg font-semibold smooth-transition"
                 >
                   Get Support
                 </Link>
               </div>
 
-              {/* Canon Card */}
+              {/* Lenovo Card */}
               <div className="bg-white p-6 rounded-xl shadow-md card-shadow hover-lift text-center border-t-4 border-red-600">
                 <div className="h-16 flex items-center justify-center mb-4">
-                  <Image
-                    src="/images/canon-logo.png"
-                    alt="Canon"
-                    width={150}
-                    height={150}
-                    className="max-h-12 w-auto object-contain"
-                  />
+                  <span className="text-3xl font-bold text-red-600">Lenovo</span>
                 </div>
-                <h3 className="font-bold text-lg mb-2">Canon Support</h3>
-                <p className="text-sm text-gray-600 mb-4">PIXMA, MAXIFY, imageCLASS</p>
+                <h3 className="font-bold text-lg mb-2">Lenovo Support</h3>
+                <p className="text-sm text-gray-600 mb-4">ThinkPad, IdeaPad, Legion, Yoga, ThinkCentre, ThinkStation</p>
                 <Link
-                  href="/support/canon"
+                  href="/support/lenovo"
                   className="block w-full bg-medium-blue hover:bg-[#CC0000] text-white text-center py-3 rounded-lg font-semibold smooth-transition"
                 >
                   Get Support
@@ -106,8 +94,39 @@ export default function Home() {
       {/* Trust Badges */}
       <TrustBadges />
       
-      {/* Printer Solution Section  */}
-      <PrinterSelection />
+      {/* Computer Solution Section  */}
+      <section className="section-padding bg-white">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-professional-navy mb-4">
+              Get Expert Solutions
+            </h2>
+            <p className="text-lg text-medium-gray max-w-2xl mx-auto">
+              Professional services covering every aspect of computer support and maintenance
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              { icon: "fas fa-desktop", title: "Compatible Computers", desc: "Full support for all computer brands and models (Desktop & Laptop)" },
+              { icon: "fas fa-wifi", title: "Network & Wi-Fi Setup", desc: "Setup and configuration for secure internet and wireless connectivity" },
+              { icon: "fas fa-cog", title: "Computer Setup & Installation", desc: "Professional installation of operating systems, drivers, and essential software" },
+              { icon: "fas fa-wrench", title: "Hardware Issues", desc: "Troubleshooting and repair for motherboard, RAM, hard drive, and other components" },
+              { icon: "fas fa-laptop-code", title: "Software Support", desc: "Virus removal, software installation, updates, and system optimization" },
+              { icon: "fas fa-database", title: "Data Recovery & Backup", desc: "Secure data recovery and reliable backup solutions" },
+              { icon: "fas fa-cloud", title: "Cloud Services", desc: "Cloud storage setup and synchronization for seamless access anywhere" },
+              { icon: "fas fa-arrow-up", title: "Upgrade & Compatibility", desc: "Expert advice on hardware upgrades and software compatibility" }
+            ].map((item, i) => (
+              <div key={i} className="bg-white p-6 rounded-xl shadow-md hover-lift border border-gray-200">
+                <div className="bg-medium-blue text-white w-12 h-12 rounded-full flex items-center justify-center mb-4">
+                  <i className={`${item.icon} text-lg`}></i>
+                </div>
+                <h3 className="font-bold text-lg mb-2 text-professional-navy">{item.title}</h3>
+                <p className="text-sm text-gray-600">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Remote Support Section */}
       <section id="remote" className="section-padding bg-soft-white">
@@ -129,8 +148,8 @@ export default function Home() {
                   Remote <span className="text-[#0096D6]">Technical Support</span>
                 </h2>
                 <p className="text-lg text-medium-gray leading-relaxed">
-                  Get immediate assistance for your printer issues without leaving your home or office. Our
-                  certified technicians provide secure remote connections to diagnose and resolve most printer
+                  Get immediate assistance for your computer issues without leaving your home or office. Our
+                  certified technicians provide secure remote connections to diagnose and resolve most computer
                   problems quickly and efficiently.
                 </p>
               </div>
@@ -138,11 +157,13 @@ export default function Home() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
                 {[
                   "Instant connection with certified technicians",
-                  "Secure remote access with permission",
-                  "Driver installation and configuration",
-                  "Network setup and troubleshooting",
-                  "Software conflicts resolution",
-                  "Print quality adjustments and calibration"
+                  "Secure remote access with your permission",
+                  "Operating system installation and configuration",
+                  "Software installation & troubleshooting (MS Office, Email, etc.)",
+                  "Virus and malware removal",
+                  "Network & Wi-Fi setup and troubleshooting",
+                  "System performance optimization",
+                  "Driver installation and updates"
                 ].map((item, index) => (
                   <div key={index} className="flex items-start p-4 bg-white rounded-lg card-shadow">
                     <div className="bg-accent-teal text-white w-8 h-8 rounded-full flex items-center justify-center mr-3 flex-shrink-0">
@@ -157,7 +178,7 @@ export default function Home() {
                 <h3 className="font-semibold text-professional-navy mb-3">How it works:</h3>
                 <p className="text-medium-gray">
                   Call our support line, and our technician will guide you through a simple process to
-                  establish a secure remote connection. We'll then diagnose and fix your printer issues in
+                  establish a secure remote connection. We'll then diagnose and fix your computer issues in
                   real-time.
                 </p>
               </div>
@@ -192,19 +213,19 @@ export default function Home() {
                   Onsite <span className="text-accent-sage">Technician Service</span>
                 </h2>
                 <p className="text-lg text-medium-gray leading-relaxed">
-                  When remote solutions aren't enough, our certified technicians come to your location for
-                  comprehensive on-site diagnosis and repair. Professional, reliable service for all major
-                  printer brands.
+                  When remote solutions aren't enough, our certified technicians come directly to your home or office for complete on-site computer diagnosis and repair. Professional and reliable service for desktops and laptops of all major brands.
                 </p>
               </div>
               {/* Features Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
                 {[
                   { icon: "fas fa-clock", text: "Same-day service available in most areas" },
-                  { icon: "fas fa-certificate", text: "Certified technicians for all major brands" },
-                  { icon: "fas fa-search", text: "Comprehensive diagnosis and repair" },
-                  { icon: "fas fa-tools", text: "Genuine parts and supplies" },
-                  { icon: "fas fa-dollar-sign", text: "Fixed pricing with no hidden fees" },
+                  { icon: "fas fa-certificate", text: "Certified technicians for all major computer brands" },
+                  { icon: "fas fa-search", text: "Complete hardware and software diagnosis" },
+                  { icon: "fas fa-tools", text: "Repair and replacement of faulty components" },
+                  { icon: "fas fa-cog", text: "Operating system installation and system upgrades" },
+                  { icon: "fas fa-shield-virus", text: "Virus removal and system optimization" },
+                  { icon: "fas fa-dollar-sign", text: "Fixed pricing with no hidden charges" },
                   { icon: "fas fa-shield-alt", text: "Service warranty on all repairs" }
                 ].map((item, index) => (
                   <div key={index} className="flex items-start p-4 bg-white rounded-lg card-shadow">
@@ -239,10 +260,10 @@ export default function Home() {
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-professional-navy mb-4">
-              Supported Printer Brands
+              Supported Computer Brands
             </h2>
             <p className="text-lg text-medium-gray max-w-2xl mx-auto">
-              Professional technical support for all major printer manufacturers
+              Professional technical support for all major computer manufacturers.
             </p>
           </div>
 
@@ -254,20 +275,23 @@ export default function Home() {
                 <div className="relative w-16 h-16 mb-2">
                   <Image src="/images/hp-logo.png" alt="HP Logo" fill className="object-contain" />
                 </div>
-                <h3 className="text-2xl font-bold text-professional-navy mb-4">HP Printers</h3>
+                <h3 className="text-2xl font-bold text-professional-navy mb-4">HP Computers</h3>
                 <div className="relative w-64 h-48">
-                  <Image src="/images/hp-printer.png" alt="HP Printer" fill className="object-contain" />
+                  <Image src="/images/hp-logo.png" alt="HP Computer" fill className="object-contain" />
                 </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">
                 <p className="text-medium-gray mb-6">
-                  Complete support for LaserJet, OfficeJet, DeskJet, and Envy series printers.
+                  Specialized technical support for HP Pavilion (home), HP Envy (premium), HP Spectre (ultrabook), HP ProBook/EliteBook (business), and HP Omen (gaming) series.
                 </p>
                 <div className="space-y-3 mb-6">
                   {[
-                    "Driver installation & updates",
-                    "Wi-Fi & USB connectivity",
-                    "Print quality optimization"
+                    "HP Support Assistant troubleshooting & updates",
+                    "BIOS & firmware updates",
+                    "Overheating and fan noise issue resolution",
+                    "Battery health check & replacement support",
+                    "Startup errors and system crash fixes",
+                    "SSD/RAM upgrade & performance enhancement"
                   ].map((item, i) => (
                     <div key={i} className="flex items-center text-sm">
                       <i className="fas fa-check-circle text-accent-teal mr-3"></i> <span>{item}</span>
@@ -278,33 +302,28 @@ export default function Home() {
                   href="/support/hp"
                   className="block w-full bg-medium-blue hover:bg-[#024AD8] text-white text-center py-3 rounded-lg font-semibold smooth-transition mt-auto"
                 >
-                  View HP Support →
+                  View HP Computer Support →
                 </Link>
               </div>
             </div>
 
-            {/* Brother Brand Card */}
+            {/* Dell Brand Card */}
             <div className="bg-white rounded-2xl overflow-hidden card-shadow brand-card-hover border border-light-gray flex flex-col h-full">
               <div className="p-8 bg-gradient-to-br from-warm-gray to-white flex flex-col items-center">
                 <div className="relative w-48 h-16 mb-2">
-                  <Image src="/images/brother-logo.png" alt="Brother Logo" fill className="object-contain" />
+                  <span className="text-4xl font-bold text-blue-800">DELL</span>
                 </div>
-                <h3 className="text-2xl font-bold text-professional-navy mb-4">Brother Printers</h3>
-                <div className="relative w-64 h-48">
-                  <Image
-                    src="/images/brother-printer.png"
-                    alt="Brother Printer"
-                    fill
-                    className="object-contain"
-                  />
+                <h3 className="text-2xl font-bold text-professional-navy mb-4">Dell Computers</h3>
+                <div className="relative w-64 h-48 flex items-center justify-center">
+                  <span className="text-6xl font-bold text-blue-800">DELL</span>
                 </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">
                 <p className="text-medium-gray mb-6">
-                  Expert support for Brother all-in-ones, label makers, and business printers.
+                  Specialized technical support for Dell Inspiron (home), XPS (premium), Vostro (small business), Latitude (corporate), and Alienware (gaming) series.
                 </p>
                 <div className="space-y-3 mb-6">
-                  {["Scanner functionality issues", "Error code resolution", "Network configuration"].map(
+                  {["Dell SupportAssist diagnostics & troubleshooting", "BIOS updates & firmware configuration", "Overheating and fan issue resolution", "Battery replacement & power management optimization", "Blue screen (BSOD) and startup error fixes", "SSD upgrades & data migration services"].map(
                     (item, i) => (
                       <div key={i} className="flex items-center text-sm">
                         <i className="fas fa-check-circle text-accent-sage mr-3"></i> <span>{item}</span>
@@ -313,39 +332,37 @@ export default function Home() {
                   )}
                 </div>
                 <Link
-                  href="/support/brother"
+                  href="/support/dell"
                   className="block w-full bg-accent-sage hover:bg-[#0D2EA0] text-white text-center py-3 rounded-lg font-semibold smooth-transition mt-auto"
                 >
-                  View Brother Support →
+                  View Dell Computer Support →
                 </Link>
               </div>
             </div>
 
-            {/* Canon Brand Card */}
+            {/* Lenovo Brand Card */}
             <div className="bg-white rounded-2xl overflow-hidden card-shadow brand-card-hover border border-light-gray flex flex-col h-full">
               <div className="p-8 bg-gradient-to-br from-light-gray to-white flex flex-col items-center">
                 <div className="relative w-48 h-16 mb-2">
-                  <Image src="/images/canon-logo.png" alt="Canon Logo" fill className="object-contain" />
+                  <span className="text-4xl font-bold text-red-600">Lenovo</span>
                 </div>
-                <h3 className="text-2xl font-bold text-professional-navy mb-4">Canon Printers</h3>
-                <div className="relative w-64 h-48">
-                  <Image
-                    src="/images/canon-printer.png"
-                    alt="Canon Printer"
-                    fill
-                    className="object-contain"
-                  />
+                <h3 className="text-2xl font-bold text-professional-navy mb-4">Lenovo Computers</h3>
+                <div className="relative w-64 h-48 flex items-center justify-center">
+                  <span className="text-6xl font-bold text-red-600">Lenovo</span>
                 </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">
                 <p className="text-medium-gray mb-6">
-                  Specialized support for PIXMA, imagePROGRAF, and SELPHY printers.
+                  Dedicated technical support for Lenovo ThinkPad (business), IdeaPad (home users), Legion (gaming), and Yoga (2-in-1) series computers.
                 </p>
                 <div className="space-y-3 mb-6">
                   {[
-                    "Photo printing optimization",
-                    "Wireless printing setup",
-                    "Mobile printing solutions"
+                    "ThinkPad business laptop setup & security configuration",
+                    "Lenovo Vantage software support & system updates",
+                    "Keyboard, touchpad & display issue troubleshooting",
+                    "Battery health check & power optimization",
+                    "Gaming performance tuning for Legion series",
+                    "Data backup & system recovery solutions"
                   ].map((item, i) => (
                     <div key={i} className="flex items-center text-sm">
                       <i className="fas fa-check-circle text-[#0096D6] mr-3"></i> <span>{item}</span>
@@ -353,10 +370,10 @@ export default function Home() {
                   ))}
                 </div>
                 <Link
-                  href="/support/canon"
+                  href="/support/lenovo"
                   className="block w-full bg-medium-blue hover:bg-[#CC0000] text-white text-center py-3 rounded-lg font-semibold smooth-transition mt-auto"
                 >
-                  View Canon Support →
+                  View Lenovo Computer Support →
                 </Link>
               </div>
             </div>
@@ -369,10 +386,10 @@ export default function Home() {
         <div className="container mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-professional-navy mb-4">
-              Common Printer Problems &amp; Solutions
+              Common Computer Problems &amp; Solutions
             </h2>
             <p className="text-lg text-medium-gray max-w-2xl mx-auto">
-              Quick guides to resolve the most frequent printer issues
+              Quick guides to resolve the most frequent computer issues
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -383,14 +400,14 @@ export default function Home() {
               </div>
               <h3 className="text-2xl font-bold text-professional-navy mb-4">Connectivity Issues</h3>
               <p className="text-medium-gray mb-6">
-                Wi-Fi, USB, or network connection problems? We provide step-by-step guides to restore your
-                printer connection.
+                Wi-Fi, Ethernet, or Bluetooth connection problems? We provide step-by-step solutions to restore your internet and network access.
               </p>
               <div className="space-y-3 mb-8">
                 {[
                   "Router settings and network configuration",
-                  "Network drivers and firmware updates",
-                  "Network settings reset procedures"
+                  "Network driver installation & updates",
+                  "IP conflict and DNS troubleshooting",
+                  "Network reset and adapter reconfiguration"
                 ].map((item, i) => (
                   <div key={i} className="flex items-start">
                     <i className="fas fa-chevron-right text-accent-teal mr-3 mt-1 text-sm"></i>{" "}
@@ -406,21 +423,21 @@ export default function Home() {
               </Link>
             </div>
 
-            {/* Ink & Toner Problems */}
+            {/* Slow Performance */}
             <div className="bg-white rounded-2xl p-8 card-shadow hover-lift border border-light-gray">
               <div className="bg-accent-sage text-white w-14 h-14 rounded-full flex items-center justify-center mb-6">
-                <i className="fas fa-tint text-xl"></i>
+                <i className="fas fa-tachometer-alt text-xl"></i>
               </div>
-              <h3 className="text-2xl font-bold text-professional-navy mb-4">Ink &amp; Toner Problems</h3>
+              <h3 className="text-2xl font-bold text-professional-navy mb-4">Slow Performance & Freezing</h3>
               <p className="text-medium-gray mb-6">
-                Print quality issues, clogged nozzles, or cartridge errors? Learn proper maintenance for
-                optimal performance.
+                Is your computer running slow or freezing frequently? Learn how to optimize system speed and stability.
               </p>
               <div className="space-y-3 mb-8">
                 {[
-                  "Print head cleaning and nozzle checks",
-                  "Compatible cartridge identification",
-                  "Cartridge chip reset procedures"
+                  "Startup program optimization",
+                  "Disk cleanup and storage management",
+                  "RAM and SSD upgrade guidance",
+                  "Background process management"
                 ].map((item, i) => (
                   <div key={i} className="flex items-start">
                     <i className="fas fa-chevron-right text-[#0096D6] mr-3 mt-1 text-sm"></i>{" "}
@@ -429,28 +446,28 @@ export default function Home() {
                 ))}
               </div>
               <Link
-                href="/troubleshooting#ink"
+                href="/troubleshooting#performance"
                 className="inline-flex items-center justify-center gap-2 w-full bg-professional-navy hover:bg-medium-blue text-white py-3 rounded-lg font-semibold smooth-transition"
               >
-                Solve Ink Issues →
+                Speed Up My Computer →
               </Link>
             </div>
 
-            {/* Error Messages & Codes */}
+            {/* Error Messages & System Crashes */}
             <div className="bg-white rounded-2xl p-8 card-shadow hover-lift border border-light-gray">
               <div className="bg-accent-teal text-white w-14 h-14 rounded-full flex items-center justify-center mb-6">
                 <i className="fas fa-exclamation-triangle text-xl"></i>
               </div>
-              <h3 className="text-2xl font-bold text-professional-navy mb-4">Error Messages &amp; Codes</h3>
+              <h3 className="text-2xl font-bold text-professional-navy mb-4">Error Messages & System Crashes</h3>
               <p className="text-medium-gray mb-6">
-                Decipher and resolve common error codes for all major printer brands. Technical fixes for
-                frequent issues.
+                Facing blue screen errors, startup failures, or system crashes? Get expert solutions for common computer errors.
               </p>
               <div className="space-y-3 mb-8">
                 {[
-                  "Paper jam solutions and sensor resets",
-                  "Memory errors and firmware issues",
-                  "Hardware malfunction diagnostics"
+                  "Blue Screen (BSOD) troubleshooting",
+                  "Startup repair and recovery mode fixes",
+                  "BIOS and firmware updates",
+                  "Hardware diagnostics and testing"
                 ].map((item, i) => (
                   <div key={i} className="flex items-start">
                     <i className="fas fa-chevron-right text-accent-sage mr-3 mt-1 text-sm"></i>{" "}
@@ -462,7 +479,7 @@ export default function Home() {
                 href="/troubleshooting#errors"
                 className="inline-flex items-center justify-center gap-2 w-full bg-professional-navy hover:bg-medium-blue text-white py-3 rounded-lg font-semibold smooth-transition"
               >
-                Fix Error Codes →
+                Fix Computer Errors →
               </Link>
             </div>
 
@@ -472,16 +489,16 @@ export default function Home() {
               <div className="bg-medium-blue text-white w-14 h-14 rounded-full flex items-center justify-center mb-6">
                 <i className="fas fa-cogs text-xl"></i>
               </div>
-              <h3 className="text-2xl font-bold text-professional-navy mb-4">Driver &amp; Software Issues</h3>
+              <h3 className="text-2xl font-bold text-professional-navy mb-4">Driver & Software Issues</h3>
               <p className="text-medium-gray mb-6">
-                Driver installation problems, compatibility issues, or software conflicts? Get the right
-                drivers and instructions.
+                Driver installation problems, software errors, or compatibility issues? Get the right tools and instructions.
               </p>
               <div className="space-y-3 mb-8">
                 {[
                   "Latest drivers for your operating system",
-                  "Clean software installation procedures",
-                  "Compatibility mode for older printers"
+                  "Clean OS installation procedures",
+                  "Software conflict resolution",
+                  "Compatibility mode for older applications"
                 ].map((item, i) => (
                   <div key={i} className="flex items-start">
                     <i className="fas fa-chevron-right text-accent-teal mr-3 mt-1 text-sm"></i>{" "}
@@ -493,7 +510,7 @@ export default function Home() {
                 href="/driver-downloads"
                 className="inline-flex items-center justify-center gap-2 w-full bg-professional-navy hover:bg-medium-blue text-white py-3 rounded-lg font-semibold smooth-transition"
               >
-                Driver Downloads →
+                Resolve Software Issues →
               </Link>
             </div>
           </div>

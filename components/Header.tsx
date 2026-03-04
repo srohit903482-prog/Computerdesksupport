@@ -23,10 +23,10 @@ export default function Header() {
                     {/* Logo / Title */}
                     <Link href="/" className="flex items-center gap-3 text-xl md:text-2xl font-semibold text-professional-navy hover:opacity-80 transition-opacity">
                         <div className="p-2 rounded-lg">
-                            <img src="/images/web-logo.png" alt="Printer Technical Support" className="w-12 h-12 md:w-20 md:h-20" />
+                            <img src="/images/web-logo.png" alt="Computer Technical Support" className="w-12 h-12 md:w-20 md:h-20" />
                         </div>
                         <h1 className="hover:text-[#0096D6] text-lg md:text-2xl whitespace-nowrap transition-colors hidden md:block font-serif">
-                            PrintDesk Support
+                            ComputerDesk Support
                         </h1>
                     </Link>
                     {/* Call Button */}

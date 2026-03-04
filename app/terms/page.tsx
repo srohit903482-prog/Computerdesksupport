@@ -7,7 +7,7 @@ export default function TermsPage() {
                     <div className="max-w-4xl mx-auto text-center">
                         <h1 className="text-4xl md:text-5xl font-bold text-professional-navy mb-6">Terms of Service</h1>
                         <p className="text-xl text-medium-gray mb-8 leading-relaxed">
-                            These terms and conditions govern your use of our printer technical support services.
+                            These terms and conditions govern your use of our computer technical support services.
                             By using our services, you agree to these terms.
                         </p>
                         <p className="text-medium-gray">
@@ -24,20 +24,20 @@ export default function TermsPage() {
                         <div className="prose prose-lg max-w-none">
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">1. Acceptance of Terms</h2>
                             <p className="text-medium-gray mb-8">
-                                By accessing or using Printer Technical Support services, you agree to be bound by these
+                                By accessing or using Computer Technical Support services, you agree to be bound by these
                                 Terms of Service. If you do not agree to these terms, please do not use our services.
                             </p>
 
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">2. Services Description</h2>
                             <p className="text-medium-gray mb-6">
-                                Printer Technical Support provides:
+                                Computer Technical Support provides:
                             </p>
                             <ul className="list-disc pl-6 text-medium-gray mb-8 space-y-2">
-                                <li>Remote technical support for printer issues</li>
+                                <li>Remote technical support for computer issues</li>
                                 <li>Onsite technician visits for hardware repairs</li>
                                 <li>Driver installation and configuration</li>
                                 <li>Network setup and troubleshooting</li>
-                                <li>Printer maintenance and optimization</li>
+                                <li>Computer maintenance and optimization</li>
                             </ul>
 
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">3. Service Availability</h2>
@@ -53,8 +53,8 @@ export default function TermsPage() {
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">4. Customer Responsibilities</h2>
                             <p className="text-medium-gray mb-6">As a customer, you agree to:</p>
                             <ul className="list-disc pl-6 text-medium-gray mb-8 space-y-2">
-                                <li>Provide accurate information about your printer and issues</li>
-                                <li>Ensure safe access to your printer and computer</li>
+                                <li>Provide accurate information about your computer and issues</li>
+                                <li>Ensure safe access to your computer and workspace</li>
                                 <li>Follow all safety instructions provided by technicians</li>
                                 <li>Backup important data before remote support sessions</li>
                                 <li>Not interfere with technicians during service delivery</li>
@@ -107,7 +107,7 @@ export default function TermsPage() {
 
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">9. Limitation of Liability</h2>
                             <p className="text-medium-gray mb-8">
-                                To the fullest extent permitted by law, Printer Technical Support shall not be liable for
+                                To the fullest extent permitted by law, Computer Technical Support shall not be liable for
                                 any indirect, incidental, special, or consequential damages resulting from the use or
                                 inability to use our services, including but not limited to data loss, business interruption,
                                 or lost profits.
@@ -132,7 +132,7 @@ export default function TermsPage() {
 
                             <h2 className="text-2xl font-bold text-professional-navy mb-6">12. Intellectual Property</h2>
                             <p className="text-medium-gray mb-8">
-                                All content, materials, and tools provided by Printer Technical Support are protected
+                                All content, materials, and tools provided by Computer Technical Support are protected
                                 by intellectual property laws. You may not reproduce, distribute, or create derivative
                                 works without our express written permission.
                             </p>
@@ -171,13 +171,13 @@ export default function TermsPage() {
                             <div className="bg-soft-blue rounded-xl p-6 card-shadow mb-8">
                                 <ul className="space-y-2 text-medium-gray">
                                     <li><strong>Phone:</strong> 903-482-1319</li>
-                                    <li><strong>Email:</strong> legal@printertechnical.com</li>
+                                    <li><strong>Email:</strong> legal@computertechnical.com</li>
                                     <li><strong>Address:</strong> [Your Business Address]</li>
                                 </ul>
                             </div>
 
                             <p className="text-medium-gray text-sm italic">
-                                By using Printer Technical Support services, you acknowledge that you have read,
+                                By using Computer Technical Support services, you acknowledge that you have read,
                                 understood, and agree to be bound by these Terms of Service.
                             </p>
                         </div>
@@ -188,7 +188,7 @@ export default function TermsPage() {
             {/* CTA Section */}
             <section className="section-padding bg-professional-navy text-white">
                 <div className="container mx-auto px-6 text-center">
-                    <h2 className="text-3xl font-bold mb-6">Ready for Professional Printer Support?</h2>
+                    <h2 className="text-3xl font-bold mb-6">Ready for Professional Computer Support?</h2>
                     <p className="text-xl mb-8 max-w-2xl mx-auto">
                         Our certified technicians provide reliable service with clear terms and fair pricing.
                     </p>

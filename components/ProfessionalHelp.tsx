@@ -8,7 +8,7 @@ export default function ProfessionalHelp() {
     name: "",
     email: "",
     serviceType: "",
-    printerBrand: "",
+    computerBrand: "",
     issue: ""
   });
 
@@ -25,7 +25,7 @@ export default function ProfessionalHelp() {
             Need Professional Help? Contact Us
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Our expert technicians are ready to provide personalized assistance for your printer issues
+            Our expert technicians are ready to provide personalized assistance for your computer issues
           </p>
         </div>
 
@@ -133,21 +133,21 @@ export default function ProfessionalHelp() {
                 </select>
 
                 <select
-                  value={formData.printerBrand}
-                  onChange={(e) => setFormData({ ...formData, printerBrand: e.target.value })}
+                  value={formData.computerBrand}
+                  onChange={(e) => setFormData({ ...formData, computerBrand: e.target.value })}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 text-gray-700"
                 >
-                  <option value="">Select Printer Brand</option>
+                  <option value="">Select Computer Brand</option>
                   <option value="hp">HP</option>
-                  <option value="canon">Canon</option>
-                  <option value="epson">Epson</option>
-                  <option value="brother">Brother</option>
-                  <option value="xerox">Xerox</option>
+                  <option value="dell">Dell</option>
+                  <option value="lenovo">Lenovo</option>
+                  <option value="asus">Asus</option>
+                  <option value="acer">Acer</option>
                   <option value="other">Other</option>
                 </select>
 
                 <textarea
-                  placeholder="Describe your printer issue in detail..."
+                  placeholder="Describe your computer issue in detail..."
                   value={formData.issue}
                   onChange={(e) => setFormData({ ...formData, issue: e.target.value })}
                   rows={6}

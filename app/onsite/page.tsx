@@ -48,11 +48,11 @@ export default function OnsitePage() {
                                 <div className="bg-accent-sage text-white w-16 h-16 rounded-full flex items-center justify-center">
                                     <i className="fas fa-tools text-2xl"></i>
                                 </div>
-                                <h1 className="text-xl whitespace-nowrap md:whitespace-normal md:text-5xl font-bold text-professional-navy">Onsite Printer Service</h1>
+                                <h1 className="text-xl whitespace-nowrap md:whitespace-normal md:text-5xl font-bold text-professional-navy">Onsite Computer Service</h1>
                             </div>
                             <p className="text-xl text-medium-gray mb-8 leading-relaxed">
-                                Professional technicians come to your location to diagnose and repair your printer.
-                                Same-day service available for all major brands including HP, Brother, Canon, and more.
+                                Professional technicians come to your location to diagnose and repair your computer.
+                                Same-day service available for all major brands including HP, Dell, Lenovo, and more.
                             </p>
 
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
@@ -81,8 +81,8 @@ export default function OnsitePage() {
 
                         <div className="rounded-2xl overflow-hidden card-shadow relative h-96">
                             <Image
-                                src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                                alt="Technician Repairing Printer"
+                                src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Technician Repairing Computer"
                                 fill
                                 className="object-cover"
                                 unoptimized // Using external URL
@@ -155,7 +155,7 @@ export default function OnsitePage() {
                                 </div>
                                 <div>
                                     <h3 className="text-xl font-bold text-professional-navy mb-2">Diagnostic Services</h3>
-                                    <p className="text-medium-gray">Comprehensive hardware and software diagnosis to identify the root cause of printer issues.</p>
+                                    <p className="text-medium-gray">Comprehensive hardware and software diagnosis to identify the root cause of computer issues.</p>
                                 </div>
                             </div>
                             <ul className="space-y-3">
@@ -174,30 +174,30 @@ export default function OnsitePage() {
                                 </div>
                                 <div>
                                     <h3 className="text-xl font-bold text-professional-navy mb-2">Hardware Repairs</h3>
-                                    <p className="text-medium-gray">Professional repair and replacement of printer components using genuine parts.</p>
+                                    <p className="text-medium-gray">Professional repair and replacement of computer components using genuine parts.</p>
                                 </div>
                             </div>
                             <ul className="space-y-3">
-                                {["Printhead replacement", "Fuser assembly repair", "Paper feed mechanism fixes", "Power supply replacement"].map((item, i) => (
+                                {["Motherboard repair", "RAM replacement", "Hard drive replacement", "Power supply repair"].map((item, i) => (
                                     <li key={i} className="flex items-center text-sm">
                                         <i className="fas fa-check text-accent-sage mr-3"></i><span>{item}</span>
                                     </li>
                                 ))}
                             </ul>
                         </div>
-                        {/* Preventive Maintenance */}
+                        {/* System Maintenance */}
                         <div className="bg-white rounded-xl p-8 card-shadow border border-light-gray">
                             <div className="flex items-start mb-6">
                                 <div className="bg-accent-sage text-white w-10 h-10 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                                     <i className="fas fa-cogs"></i>
                                 </div>
                                 <div>
-                                    <h3 className="text-xl font-bold text-professional-navy mb-2">Preventive Maintenance</h3>
-                                    <p className="text-medium-gray">Regular maintenance to keep your printer running smoothly and prevent future issues.</p>
+                                    <h3 className="text-xl font-bold text-professional-navy mb-2">System Maintenance</h3>
+                                    <p className="text-medium-gray">Regular maintenance to keep your computer running smoothly and prevent future issues.</p>
                                 </div>
                             </div>
                             <ul className="space-y-3">
-                                {["Internal cleaning and lubrication", "Wear part inspection", "Calibration and adjustments", "Firmware updates"].map((item, i) => (
+                                {["System cleanup and optimization", "Virus removal and security", "Software updates", "Performance tuning"].map((item, i) => (
                                     <li key={i} className="flex items-center text-sm">
                                         <i className="fas fa-check text-accent-sage mr-3"></i><span>{item}</span>
                                     </li>
@@ -212,11 +212,11 @@ export default function OnsitePage() {
                                 </div>
                                 <div>
                                     <h3 className="text-xl font-bold text-professional-navy mb-2">Network Setup</h3>
-                                    <p className="text-medium-gray">Professional installation and configuration of network printers and multifunction devices.</p>
+                                    <p className="text-medium-gray">Professional installation and configuration of network connections and internet access.</p>
                                 </div>
                             </div>
                             <ul className="space-y-3">
-                                {["Wi-Fi network configuration", "Print server setup", "Mobile printing configuration", "Security settings"].map((item, i) => (
+                                {["Wi-Fi network configuration", "Ethernet setup", "Router configuration", "Security settings"].map((item, i) => (
                                     <li key={i} className="flex items-center text-sm">
                                         <i className="fas fa-check text-accent-sage mr-3"></i><span>{item}</span>
                                     </li>
@@ -263,16 +263,16 @@ export default function OnsitePage() {
 
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                     <div>
-                                        <label className="block text-professional-navy font-medium mb-2">Printer Brand *</label>
+                                        <label className="block text-professional-navy font-medium mb-2">Computer Brand *</label>
                                         <select required
                                             className="w-full px-4 py-3 border border-light-gray rounded-lg focus:outline-none focus:ring-2 focus:ring-accent-sage focus:border-transparent">
                                             <option value="">Select Brand</option>
                                             <option value="hp">HP</option>
-                                            <option value="brother">Brother</option>
-                                            <option value="canon">Canon</option>
-                                            <option value="epson">Epson</option>
-                                            <option value="xerox">Xerox</option>
-                                            <option value="lexmark">Lexmark</option>
+                                            <option value="dell">Dell</option>
+                                            <option value="lenovo">Lenovo</option>
+                                            <option value="asus">ASUS</option>
+                                            <option value="acer">Acer</option>
+                                            <option value="apple">Apple</option>
                                             <option value="other">Other</option>
                                         </select>
                                     </div>
@@ -283,7 +283,7 @@ export default function OnsitePage() {
                                             className="w-full px-4 py-3 border border-light-gray rounded-lg focus:outline-none focus:ring-2 focus:ring-accent-sage focus:border-transparent">
                                             <option value="">Select Service</option>
                                             <option value="repair">Hardware Repair</option>
-                                            <option value="maintenance">Preventive Maintenance</option>
+                                            <option value="maintenance">System Maintenance</option>
                                             <option value="network">Network Setup</option>
                                             <option value="diagnosis">Diagnostic Only</option>
                                             <option value="emergency">Emergency Service</option>

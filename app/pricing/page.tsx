@@ -10,7 +10,7 @@ export default function PricingPage() {
       <section className="bg-gradient-to-br from-blue-50 to-white py-24 text-center">
         <div className="container mx-auto px-6">
           <h1 className="text-5xl font-bold text-gray-900 mb-6">
-            Get Your Printer Working Today.
+            Get Your Computer Working Today.
           </h1>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
             Expert remote support & diagnostics. We identify the issue and fix it fast without you leaving your desk.
@@ -32,7 +32,7 @@ export default function PricingPage() {
             <div>
               <strong className="text-gray-900">Our "No Fix, No Fee" Promise:</strong>
               <p className="text-gray-700 mt-2">
-                We charge a small diagnostic fee ($19.99) to start. If we can't fix your printer, we refund this fee immediately. If we fix it, the fee is credited toward your repair total.
+                We charge a small diagnostic fee ($19.99) to start. If we can't fix your computer, we refund this fee immediately. If we fix it, the fee is credited toward your repair total.
               </p>
             </div>
           </div>
@@ -125,13 +125,13 @@ export default function PricingPage() {
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Simple Fix</h3>
               <div className="text-5xl font-bold text-gray-900 mb-2">$49.99</div>
-              <p className="text-gray-600 mb-6">Best for: Driver updates & jams.</p>
+              <p className="text-gray-600 mb-6">Best for: Driver updates & system issues.</p>
               <hr className="border-gray-200 mb-6" />
               <ul className="space-y-3 text-gray-700 mb-8">
                 <li><strong>Includes Diagnostic Fee</strong></li>
                 <li>Driver Installation/Update</li>
                 <li>Software Configuration</li>
-                <li>Print Spooler Reset</li>
+                <li>System Service Reset</li>
                 <li>7-Day Follow-up Support</li>
               </ul>
               <a
@@ -146,7 +146,7 @@ export default function PricingPage() {
             <div className="bg-white rounded-xl p-8 shadow-lg text-center">
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Complex Repair</h3>
               <div className="text-5xl font-bold text-gray-900 mb-2">$89.99+</div>
-              <p className="text-gray-600 mb-6">Best for: Deep network issues.</p>
+              <p className="text-gray-600 mb-6">Best for: Deep network & system issues.</p>
               <hr className="border-gray-200 mb-6" />
               <ul className="space-y-3 text-gray-700 mb-8">
                 <li><strong>Includes Diagnostic Fee</strong></li>
@@ -185,7 +185,7 @@ export default function PricingPage() {
               },
               {
                 question: "What if the problem is hardware related?",
-                answer: "We specialize in software and network issues. If we discover a broken gear or physical hardware failure, we will stop the session, refund your diagnostic fee in full, and advise you on the best local repair shop or replacement option."
+                answer: "We specialize in software and network issues. If we discover a hardware failure like a broken hard drive or motherboard issue, we will stop the session, refund your diagnostic fee in full, and advise you on the best local repair shop or replacement option."
               }
             ].map((faq, index) => (
               <div key={index} className="border-b border-gray-200 pb-4">

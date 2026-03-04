@@ -46,8 +46,8 @@ export default function ContactPage() {
                     <div className="text-center max-w-4xl mx-auto">
                         <h1 className="text-4xl md:text-5xl font-bold text-professional-navy mb-6">Contact Us</h1>
                         <p className="text-xl text-medium-gray mb-8 leading-relaxed">
-                            Get in touch with our certified printer support team. We're available 24/7 to help you resolve
-                            any printer issues with professional, reliable service.
+                            Get in touch with our certified computer support team. We're available 24/7 to help you resolve
+                            any computer issues with professional, reliable service.
                         </p>
 
                         <div className="bg-white rounded-2xl p-8 card-shadow max-w-4xl mx-auto">
@@ -139,16 +139,16 @@ export default function ContactPage() {
                                 </div>
 
                                 <div>
-                                    <label className="block text-professional-navy font-medium mb-2">Printer Brand *</label>
+                                    <label className="block text-professional-navy font-medium mb-2">Computer Brand *</label>
                                     <select required
                                         className="w-full px-4 py-3 border border-light-gray rounded-lg focus:outline-none focus:ring-2 focus:ring-medium-blue focus:border-transparent">
                                         <option value="">Select Brand</option>
                                         <option value="hp">HP</option>
-                                        <option value="brother">Brother</option>
-                                        <option value="canon">Canon</option>
-                                        <option value="epson">Epson</option>
-                                        <option value="xerox">Xerox</option>
-                                        <option value="lexmark">Lexmark</option>
+                                        <option value="dell">Dell</option>
+                                        <option value="lenovo">Lenovo</option>
+                                        <option value="asus">ASUS</option>
+                                        <option value="acer">Acer</option>
+                                        <option value="apple">Apple</option>
                                         <option value="other">Other</option>
                                         <option value="not-sure">Not Sure</option>
                                     </select>
@@ -158,14 +158,14 @@ export default function ContactPage() {
                                     <label className="block text-professional-navy font-medium mb-2">Subject *</label>
                                     <input type="text" required
                                         className="w-full px-4 py-3 border border-light-gray rounded-lg focus:outline-none focus:ring-2 focus:ring-medium-blue focus:border-transparent"
-                                        placeholder="Brief description of your issue" />
+                                        placeholder="Brief description of your computer issue" />
                                 </div>
 
                                 <div>
                                     <label className="block text-professional-navy font-medium mb-2">Message *</label>
                                     <textarea rows={5} required
                                         className="w-full px-4 py-3 border border-light-gray rounded-lg focus:outline-none focus:ring-2 focus:ring-medium-blue focus:border-transparent"
-                                        placeholder="Please describe your printer issue in detail..."></textarea>
+                                        placeholder="Please describe your computer issue in detail..."></textarea>
                                 </div>
 
                                 <div className="flex items-center">
@@ -276,11 +276,11 @@ export default function ContactPage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                         {[
                             { q: "How quickly can you help me?", a: "We offer immediate phone support 24/7. Remote sessions typically start within 15 minutes. Onsite service is available same-day in most areas." },
-                            { q: "Do you support all printer brands?", a: "Yes, we support all major printer brands including HP, Brother, Canon, Epson, Xerox, and Lexmark. Our technicians are certified for multiple manufacturers." },
-                            { q: "What is remote support?", a: "Remote support allows our technicians to securely connect to your computer to diagnose and fix printer issues without needing to visit your location." },
+                            { q: "Do you support all computer brands?", a: "Yes, we support all major computer brands including HP, Dell, Lenovo, ASUS, Acer, and Apple. Our technicians are certified for multiple manufacturers." },
+                            { q: "What is remote support?", a: "Remote support allows our technicians to securely connect to your computer to diagnose and fix computer issues without needing to visit your location." },
                             { q: "Are your services guaranteed?", a: "Yes, all our services come with a 30-day warranty on labor. We use genuine parts and provide detailed service reports for your records." },
-                            { q: "How much does onsite service cost?", a: "We offer competitive fixed pricing with no hidden fees. Contact us for a free quote based on your specific printer issue and location." },
-                            { q: "Do you offer emergency service?", a: "Yes, we provide 24/7 emergency service with priority response times for critical printer failures that affect business operations." }
+                            { q: "How much does onsite service cost?", a: "We offer competitive fixed pricing with no hidden fees. Contact us for a free quote based on your specific computer issue and location." },
+                            { q: "Do you offer emergency service?", a: "Yes, we provide 24/7 emergency service with priority response times for critical computer failures that affect business operations." }
                         ].map((faq, index) => (
                             <div key={index} className="bg-white rounded-xl p-6 card-shadow">
                                 <h3 className="text-lg font-bold text-professional-navy mb-3">{faq.q}</h3>
@@ -294,9 +294,9 @@ export default function ContactPage() {
             {/* CTA Section */}
             <section className="section-padding bg-professional-navy text-white">
                 <div className="container mx-auto px-6 text-center">
-                    <h2 className="text-3xl font-bold mb-6">Ready to Get Your Printer Fixed?</h2>
+                    <h2 className="text-3xl font-bold mb-6">Ready to Get Your Computer Fixed?</h2>
                     <p className="text-xl mb-8 max-w-2xl mx-auto">
-                        Our certified technicians are standing by to help you resolve any printer issue quickly and professionally.
+                        Our certified technicians are standing by to help you resolve any computer issue quickly and professionally.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">
