@@ -7,16 +7,16 @@ export default function RepairPage() {
             <section className="section-padding bg-gradient-to-br from-soft-blue via-soft-white to-warm-gray">
                 <div className="container mx-auto px-6">
                     <div className="text-center max-w-4xl mx-auto">
-                        <h1 className="text-4xl md:text-5xl font-bold text-professional-navy mb-6">Professional Printer Repair</h1>
+                        <h1 className="text-4xl md:text-5xl font-bold text-professional-navy mb-6">Professional Computer Repair</h1>
                         <p className="text-xl text-medium-gray mb-8 leading-relaxed">
-                            Expert repair services for all printer types. Our certified technicians diagnose and fix
-                            hardware issues, component failures, and mechanical problems with genuine parts.
+                            Expert repair services for all computer types. Our certified technicians diagnose and fix
+                            hardware issues, component failures, and system problems with genuine parts.
                         </p>
 
                         <div className="bg-white rounded-2xl p-8 card-shadow max-w-3xl mx-auto">
                             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
                                 {[
-                                    { icon: "tools", title: "Hardware Repair", desc: "Component replacement and mechanical fixes", color: "accent-teal" },
+                                    { icon: "wrench", title: "Hardware Repair", desc: "Component replacement and system fixes", color: "accent-teal" },
                                     { icon: "certificate", title: "Certified Technicians", desc: "Manufacturer-trained repair specialists", color: "accent-sage" },
                                     { icon: "shield-alt", title: "Service Warranty", desc: "90-day warranty on all repairs", color: "medium-blue" }
                                 ].map((item, i) => (
@@ -49,11 +49,11 @@ export default function RepairPage() {
                             </div>
                             <ul className="space-y-3 text-medium-gray">
                                 {[
-                                    "Printhead replacement and repair",
-                                    "Fuser assembly replacement",
-                                    "Paper feed mechanism repair",
+                                    "Motherboard and circuit repair",
+                                    "RAM and storage replacement",
+                                    "Display and screen repair",
                                     "Power supply replacement",
-                                    "Logic board and circuit repair"
+                                    "Cooling system and fan repair"
                                 ].map((item, i) => (
                                     <li key={i} className="flex items-center">
                                         <i className="fas fa-check text-accent-teal mr-3"></i>
@@ -72,11 +72,11 @@ export default function RepairPage() {
                             </div>
                             <ul className="space-y-3 text-medium-gray">
                                 {[
-                                    "Paper jam removal and prevention",
-                                    "Scanner assembly repair",
-                                    "ADF mechanism service",
-                                    "Tray and roller replacement",
-                                    "Calibration and alignment"
+                                    "Keyboard and touchpad repair",
+                                    "USB port and connector repair",
+                                    "Battery replacement",
+                                    "Hard drive and SSD upgrade",
+                                    "System calibration and testing"
                                 ].map((item, i) => (
                                     <li key={i} className="flex items-center">
                                         <i className="fas fa-check text-[#0096D6] mr-3"></i>
@@ -116,20 +116,18 @@ export default function RepairPage() {
             {/* Brands We Repair (Simplified Grid) */}
             <section className="section-padding bg-white">
                 <div className="container mx-auto px-6">
-                    <h2 className="text-3xl font-bold text-professional-navy text-center mb-12">Printer Brands We Repair</h2>
+                    <h2 className="text-3xl font-bold text-professional-navy text-center mb-12">Computer Brands We Repair</h2>
 
-                    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                    <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
                         {[
-                            { name: "HP", logo: "hp-logo.png", color: "soft-blue" },
-                            { name: "Brother", logo: "brother-logo.png", color: "warm-gray" },
-                            { name: "Canon", logo: "canon-logo.png", color: "soft-white", border: true },
-                            { name: "Epson", logo: "epson-logo.png", color: "light-gray" },
-                            { name: "Xerox", logo: "xerox-logo.png", color: "soft-blue" },
-                            { name: "Lexmark", logo: "lexmark-logo.png", color: "warm-gray" }
+                            { name: "HP", color: "soft-blue" },
+                            { name: "Dell", color: "warm-gray" },
+                            { name: "Lenovo", color: "soft-white", border: true },
+                            { name: "ASUS", color: "light-gray" },
+                            { name: "Acer", color: "soft-blue" },
+                            { name: "Apple", color: "warm-gray" }
                         ].map((brand, i) => (
                             <div key={i} className={`bg-${brand.color} rounded-xl p-6 text-center card-shadow hover-lift ${brand.border ? 'border border-light-gray' : ''}`}>
-                                {/* Note: In a real app, I'd use local images if available. For now using placeholder logic or external if I had URLs, but I'll use text fallback primarily or Next.js Image if I have the assets. */}
-                                {/* Assuming I don't have all specific logo assets locally renamed, I will just use text or generic if I can't confirm. But I'll try to use the component structure. */}
                                 <p className="font-medium text-professional-navy font-bold">{brand.name}</p>
                             </div>
                         ))}
@@ -140,9 +138,9 @@ export default function RepairPage() {
             {/* CTA Section */}
             <section className="section-padding bg-professional-navy text-white">
                 <div className="container mx-auto px-6 text-center">
-                    <h2 className="text-3xl font-bold mb-6">Need Printer Repair?</h2>
+                    <h2 className="text-3xl font-bold mb-6">Need Computer Repair?</h2>
                     <p className="text-xl mb-8 max-w-2xl mx-auto">
-                        Our certified technicians can repair any printer issue with professional service and genuine parts.
+                        Our certified technicians can repair any computer issue with professional service and genuine parts.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-6 justify-center">

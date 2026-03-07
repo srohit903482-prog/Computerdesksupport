@@ -8,8 +8,8 @@ import Footer from "@/components/Footer";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-    title: "Printer Technical Support - Professional Service for HP, Brother, Canon and other brands printers",
-    description: "Expert troubleshooting and technical solutions for HP, Brother, Canon, and all major printer brands.",
+    title: "Computer Technical Support - Professional Service for HP, Dell, Lenovo and All Major Brands",
+    description: "Expert troubleshooting and technical solutions for HP, Dell, Lenovo, and all major computer brands. 24/7 remote and onsite support.",
 };
 
 import { ChatProvider } from "@/components/ChatProvider";

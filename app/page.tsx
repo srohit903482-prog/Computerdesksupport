@@ -40,9 +40,9 @@ export default function Home() {
                   <Image
                     src="/images/hp-logo.png"
                     alt="HP"
-                    width={150}
-                    height={150}
-                    className="max-h-12 w-auto object-contain"
+                    width={180}
+                    height={180}
+                    className="max-h-14 w-auto object-contain"
                   />
                 </div>
                 <h3 className="font-bold text-lg mb-2">HP Support</h3>
@@ -58,7 +58,13 @@ export default function Home() {
               {/* Dell Card */}
               <div className="bg-white p-6 rounded-xl shadow-md card-shadow hover-lift text-center border-t-4 border-blue-800">
                 <div className="h-16 flex items-center justify-center mb-4">
-                  <span className="text-3xl font-bold text-blue-800">DELL</span>
+                  <Image
+                    src="/images/dell-logo.png"
+                    alt="Dell"
+                    width={150}
+                    height={150}
+                    className="max-h-12 w-auto object-contain"
+                  />
                 </div>
                 <h3 className="font-bold text-lg mb-2">Dell Support</h3>
                 <p className="text-sm text-gray-600 mb-4">Inspiron, XPS, Vostro, Latitude, OptiPlex, Alienware</p>
@@ -73,7 +79,13 @@ export default function Home() {
               {/* Lenovo Card */}
               <div className="bg-white p-6 rounded-xl shadow-md card-shadow hover-lift text-center border-t-4 border-red-600">
                 <div className="h-16 flex items-center justify-center mb-4">
-                  <span className="text-3xl font-bold text-red-600">Lenovo</span>
+                  <Image
+                    src="/images/lenovo-logo.png"
+                    alt="Lenovo"
+                    width={150}
+                    height={150}
+                    className="max-h-12 w-auto object-contain"
+                  />
                 </div>
                 <h3 className="font-bold text-lg mb-2">Lenovo Support</h3>
                 <p className="text-sm text-gray-600 mb-4">ThinkPad, IdeaPad, Legion, Yoga, ThinkCentre, ThinkStation</p>
@@ -276,8 +288,8 @@ export default function Home() {
                   <Image src="/images/hp-logo.png" alt="HP Logo" fill className="object-contain" />
                 </div>
                 <h3 className="text-2xl font-bold text-professional-navy mb-4">HP Computers</h3>
-                <div className="relative w-64 h-48">
-                  <Image src="/images/hp-logo.png" alt="HP Computer" fill className="object-contain" />
+                <div className="relative w-80 h-64">
+                  <Image src="/images/hp-computer.png" alt="HP Computer" fill className="object-contain mix-blend-multiply" />
                 </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">
@@ -310,12 +322,12 @@ export default function Home() {
             {/* Dell Brand Card */}
             <div className="bg-white rounded-2xl overflow-hidden card-shadow brand-card-hover border border-light-gray flex flex-col h-full">
               <div className="p-8 bg-gradient-to-br from-warm-gray to-white flex flex-col items-center">
-                <div className="relative w-48 h-16 mb-2">
-                  <span className="text-4xl font-bold text-blue-800">DELL</span>
+                <div className="relative w-48 h-16 mb-2 flex items-center justify-center">
+                  <Image src="/images/dell-logo.png" alt="Dell Logo" width={120} height={50} className="object-contain" />
                 </div>
                 <h3 className="text-2xl font-bold text-professional-navy mb-4">Dell Computers</h3>
-                <div className="relative w-64 h-48 flex items-center justify-center">
-                  <span className="text-6xl font-bold text-blue-800">DELL</span>
+                <div className="relative w-80 h-64">
+                  <Image src="/images/dell-computer.png" alt="Dell Computer" fill className="object-contain mix-blend-multiply" />
                 </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">
@@ -343,12 +355,12 @@ export default function Home() {
             {/* Lenovo Brand Card */}
             <div className="bg-white rounded-2xl overflow-hidden card-shadow brand-card-hover border border-light-gray flex flex-col h-full">
               <div className="p-8 bg-gradient-to-br from-light-gray to-white flex flex-col items-center">
-                <div className="relative w-48 h-16 mb-2">
-                  <span className="text-4xl font-bold text-red-600">Lenovo</span>
+                <div className="relative w-48 h-16 mb-2 flex items-center justify-center">
+                  <Image src="/images/lenovo-logo.png" alt="Lenovo Logo" width={140} height={50} className="object-contain" />
                 </div>
                 <h3 className="text-2xl font-bold text-professional-navy mb-4">Lenovo Computers</h3>
-                <div className="relative w-64 h-48 flex items-center justify-center">
-                  <span className="text-6xl font-bold text-red-600">Lenovo</span>
+                <div className="relative w-80 h-64">
+                  <Image src="/images/lenovo-computer.png" alt="Lenovo Computer" fill className="object-contain mix-blend-multiply" />
                 </div>
               </div>
               <div className="p-6 flex flex-col flex-grow">

@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://www.printertechnical.com'; // Replace with your actual domain
+    const baseUrl = 'https://www.computertechnical.com';
 
     const staticRoutes = [
         '',
@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: route === '' ? 1 : 0.8,
     }));
 
-    const brands = ['hp', 'brother', 'canon', 'epson', 'xerox', 'lexmark'];
+    const brands = ['hp', 'dell', 'lenovo'];
     const brandRoutes = brands.map((brand) => ({
         url: `${baseUrl}/support/${brand}`,
         lastModified: new Date(),

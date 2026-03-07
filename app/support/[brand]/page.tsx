@@ -102,11 +102,11 @@ export default function BrandSupportPage({ params }: { params: { brand: string }
               <div className="relative">
                 <div className="absolute inset-0 bg-blue-200 rounded-full filter blur-3xl opacity-20"></div>
                 <Image
-                  src={brand.printerImage}
-                  alt={`${brand.name} Printer`}
+                  src={brand.computerImage}
+                  alt={`${brand.name} Computer`}
                   width={500}
                   height={400}
-                  className="relative z-10 w-full max-w-md mx-auto drop-shadow-2xl"
+                  className="relative z-10 w-full max-w-md mx-auto drop-shadow-2xl mix-blend-multiply"
                   priority
                 />
               </div>

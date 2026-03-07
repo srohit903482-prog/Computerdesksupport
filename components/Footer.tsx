@@ -13,7 +13,7 @@ export default function Footer() {
                     <div>
                         <div className="flex flex-col items-center md:items-start gap-3 mb-6 -mt-4">
                             <div className="p-2 rounded-lg">
-                                <img src="/images/web-logo.png" alt="Printer Desk Support" className="w-24 h-24" />
+                                <img src="/images/web-logo.png" alt="Computer Desk Support" className="w-24 h-24" />
                             </div>
                             <Link href="/" className="text-xl font-semibold font-serif hover:text-[#0096D6] transition-colors">ComputerDesk Support</Link>
                         </div>
